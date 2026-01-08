@@ -1,2 +1,2 @@
-# Responsive-Text
-Responsive text is by default text.
+# Dropdown_content
+It is used to show content in drop list.
